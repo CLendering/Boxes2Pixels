@@ -27,6 +27,16 @@
       </p>
 
       <nav class="linkrow" aria-label="Project links">
+        <a class="pill pill-dark" href="https://openaccess.thecvf.com/content/CVPR2026W/AI4RWC/papers/Lendering_Boxes2Pixels_Learning_Defect_Segmentation_from_Noisy_SAM_Masks_CVPRW_2026_paper.pdf" target="_blank" rel="noopener">
+          <span class="pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2h8l5 5v15H6z" />
+              <path d="M14 2v5h5M9 12h7M9 16h7" />
+            </svg>
+          </span>
+          <span class="pill-text">CVPR Workshop PDF</span>
+        </a>
+
         <a class="pill pill-dark" href="https://arxiv.org/abs/2604.11162" target="_blank" rel="noopener">
           <span class="pill-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="18" height="18" role="img" focusable="false" aria-label="Paper">
@@ -52,6 +62,11 @@
           </span>
           <span class="pill-text">HF Paper</span>
         </a>
+
+        <a class="pill pill-dark" href="#bibtex">
+          <span class="pill-icon" aria-hidden="true">{ }</span>
+          <span class="pill-text">BibTeX</span>
+        </a>
       </nav>
     </header>
 
@@ -62,7 +77,7 @@
         The student combines a hierarchical decoder over frozen DINOv2 features, an auxiliary binary localization head, and one-sided online self-correction to recover sparse defects missed by pseudo-labels.
         On a manually annotated wind turbine inspection benchmark, Boxes2Pixels improves anomaly mIoU by <strong>+6.97</strong> and binary IoU by <strong>+9.71</strong> over the strongest baseline trained under identical weak supervision.
       </p>
-      
+
       <img class="teaser" src="assets/teaser.png" alt="Boxes2Pixels qualitative overview" style="margin-top: 24px;">
       <p class="caption">
         From coarse bounding boxes to dense defect masks. SAM pseudo-masks provide weak supervision, but the final student is trained to correct systematic teacher errors.
@@ -319,14 +334,16 @@
     └── yolo_labels/</pre>
     </section>
 
-    <section>
+    <section id="bibtex">
       <h2>Citation</h2>
-      <pre class="bibtex">@article{lendering2026boxes2pixels,
-  title   = {Boxes2Pixels: Learning Defect Segmentation from Noisy SAM Masks},
-  author  = {Lendering, Camile and Akdag, Erkut and Bondarev, Egor},
-  journal = {arXiv preprint arXiv:2604.11162},
-  year    = {2026}
-}</pre>
+      <pre class="bibtex"><code>@InProceedings{Lendering_2026_CVPR,
+    author    = {Lendering, Camile and Akdag, Erkut and Bondarau, Egor},
+    title     = {Boxes2Pixels: Learning Defect Segmentation from Noisy SAM Masks},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+    month     = {June},
+    year      = {2026},
+    pages     = {9203--9212}
+}</code></pre>
     </section>
 
     <footer class="footer">
