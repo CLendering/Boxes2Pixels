@@ -13,7 +13,9 @@
   <a href="https://drive.google.com/file/d/1xxMCupm-VB2calqLJeQh_FDsncjhxepb/view?usp=sharing">
     <img src="https://img.shields.io/badge/Dataset-Google%20Drive-blue">
   </a>
-  <img src="https://img.shields.io/badge/AI4RWC-CVPR%202026-green">
+  <a href="https://openaccess.thecvf.com/content/CVPR2026W/AI4RWC/papers/Lendering_Boxes2Pixels_Learning_Defect_Segmentation_from_Noisy_SAM_Masks_CVPRW_2026_paper.pdf">
+    <img src="https://img.shields.io/badge/AI4RWC-CVPR%202026-green" alt="AI4RWC at CVPR 2026 workshop paper (PDF)">
+  </a>
 </p>
 
 Accepted to **AI4RWC @ CVPR 2026**.
